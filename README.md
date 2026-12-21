@@ -72,7 +72,7 @@ A photo of the sky posted on the platform is recognised with no hint given: the 
 
 ### Away from the screen
 
-A telescope, fishing rods and a bass guitar. And never couscous without gruyère.
+A telescope, fishing rods and a bass guitar.
 
 <p align="center">
   <a href="https://codecrafted.fr/en/contact"><img src="assets/en/button-write.svg" height="48" alt="Write to me"></a>
@@ -158,7 +158,7 @@ npm run build:offline                          # redessine à partir du dernier 
 
 ## Hors de l’écran
 
-Un télescope, des cannes à pêche et une basse. Et jamais de couscous sans gruyère.
+Un télescope, des cannes à pêche et une basse.
 
 <p align="center">
   <a href="https://codecrafted.fr/contact"><img src="assets/button-write.svg" height="48" alt="Écrire"></a>
