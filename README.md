@@ -73,6 +73,17 @@ A photo of the sky posted on the platform is recognised with no hint given: the 
   <img src="assets/en/bench-light.svg" width="100%" alt="The workbench: Vue 3, Nuxt 4, TypeScript, Vuetify, Three.js; Node.js, Express, Laravel, RabbitMQ, Redis Streams, WebSocket; C#, .NET, WPF, Electron; PostgreSQL, MongoDB, MariaDB, Redis, Elasticsearch, MinIO; Docker, GitHub Actions, GitLab CI, SonarQube, Sentry. Each tool carries one dot per project where it is used.">
 </picture>
 
+### Behind the servers
+
+<a href="https://github.com/ilogus">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/en/partner-dark.svg">
+    <img src="assets/en/partner-light.svg" width="100%" alt="IloGus, the Sensei: system administrator, Rahona. VPS, Proxmox: the whole infrastructure runs through him.">
+  </picture>
+</a>
+
+All these projects run on infrastructure kept by **[IloGus](https://github.com/ilogus)**, system administrator: VPS, Proxmox and everything that goes with it, under the banner of his one-person business, **[Rahona](https://rahona-hosting.com)**. He has followed, helped and encouraged each of these projects from the start, and it goes both ways for his own. His nickname at the workshop: the “Sensei”.
+
 ### Away from the screen
 
 A telescope, fishing rods and a bass guitar.
@@ -158,6 +169,17 @@ npm run build:offline                          # redessine à partir du dernier 
 ```
 
 </details>
+
+## Derrière les serveurs
+
+<a href="https://github.com/ilogus">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/partner-dark.svg">
+    <img src="assets/partner-light.svg" width="100%" alt="IloGus, le Senseï : administrateur système, Rahona. VPS, Proxmox : toute l’infrastructure passe par lui.">
+  </picture>
+</a>
+
+Tous ces projets tournent sur une infrastructure tenue par **[IloGus](https://github.com/ilogus)**, administrateur système : VPS, Proxmox et tout ce qui va avec, sous l’enseigne de son auto-entreprise, **[Rahona](https://rahona-hosting.com)**. Il suit, aide et encourage chacun de ces projets depuis le début, et c’est réciproque pour les siens. Son surnom à l’atelier : le « Senseï ».
 
 ## Hors de l’écran
 

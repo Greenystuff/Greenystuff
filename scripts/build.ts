@@ -7,6 +7,7 @@ import { THEMES } from './lib/palette.ts';
 import { bench } from './scenes/bench.ts';
 import { button } from './scenes/button.ts';
 import { hero } from './scenes/hero.ts';
+import { partner } from './scenes/partner.ts';
 import { siteLink } from './scenes/siteLink.ts';
 import { sky } from './scenes/sky.ts';
 import { universeCard } from './scenes/universes.ts';
@@ -40,6 +41,7 @@ for (const locale of LOCALES) {
         write(`${folder}hero-${theme}.svg`, hero(theme, locale));
         write(`${folder}sky-${theme}.svg`, sky(theme, locale, year, night, now));
         write(`${folder}bench-${theme}.svg`, bench(theme, locale));
+        write(`${folder}partner-${theme}.svg`, partner(theme, locale));
     }
     for (const world of WORLDS) {
         write(`${folder}world-${world.id}.svg`, worldCard(world, locale));

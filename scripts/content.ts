@@ -171,6 +171,7 @@ export interface Copy {
         clock: (hour: number, minute: number) => string;
         summary: (figures: { total: string; activeDays: number; longestStreak: number; place: string; phase: string; percent: number }) => string;
     };
+    partner: { label: string; text: string };
     write: string;
 }
 
@@ -255,6 +256,10 @@ export const COPY: Record<Locale, Copy> = {
             summary: ({ total, activeDays, longestStreak, place, phase, percent }) =>
                 `Le ciel de l’année : ${total} contributions en un an, ${activeDays} jours actifs, plus longue série de ${longestStreak} jours. Cette nuit à ${place} : ${phase.toLowerCase()}, éclairée à ${percent} %.`,
         },
+        partner: {
+            label: 'Le Senseï · Administrateur système · Rahona',
+            text: 'VPS, Proxmox : toute l’infrastructure passe par lui.',
+        },
         write: 'Écrire',
     },
     en: {
@@ -335,6 +340,10 @@ export const COPY: Record<Locale, Copy> = {
             summary: ({ total, activeDays, longestStreak, place, phase, percent }) =>
                 `The year’s sky: ${total} contributions in one year, ${activeDays} active days, longest streak of ${longestStreak} days. Tonight in ${place}: ${phase.toLowerCase()}, ${percent}% lit.`,
         },
+        partner: {
+            label: 'The Sensei · System administrator · Rahona',
+            text: 'VPS, Proxmox: the whole infrastructure runs through him.',
+        },
         write: 'Write to me',
     },
 };
@@ -345,6 +354,12 @@ export const OBSERVER = {
     latitude: 44.8378,
     longitude: -0.5792,
     timeZone: 'Europe/Paris',
+} as const;
+
+// Celui qui tient les serveurs, sous le nom qu'il se donne sur GitHub
+export const PARTNER = {
+    name: 'IloGus',
+    github: 'https://github.com/ilogus',
 } as const;
 
 export const GITHUB_LOGIN = 'Greenystuff';
