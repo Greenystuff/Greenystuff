@@ -1,0 +1,59 @@
+name: Rafraîchir le profil
+
+# Redessine les images du README : le ciel des contributions change chaque jour,
+# les autres panneaux quand le script, les polices ou les illustrations changent.
+
+on:
+  schedule:
+    # Vers midi à Paris : la Lune et la nuit noire annoncées sont celles du soir qui vient
+    - cron: '17 10 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'fonts/**'
+      - 'images/**'
+      - 'package*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    name: Dessiner et publier
+    # Dépôt public : les minutes ne sont pas décomptées, et un runner auto-hébergé y exécuterait
+    # le code de n'importe quelle demande de fusion venue d'un fork.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - run: npm ci
+
+      - run: npm run typecheck
+
+      - name: Dessiner les images
+        run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Publier ce qui a changé
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets data
+          if git diff --cached --quiet; then
+            echo 'Rien à publier.'
+          else
+            git commit -m '[Chore] Images du profil redessinées'
+            git push
+          fi

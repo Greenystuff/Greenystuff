@@ -1,71 +1,171 @@
-<!-- Introduction -->
-<h1 align="center">
-Hello world!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h1>
+<!-- Les images de cette page sont fabriquées par scripts/build.ts : voir « Comment cette page se fabrique ». -->
 
-<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=435&lines=I'm+David+Meunier;I'm+a+Fullstack+Developer" alt="Typing SVG" /></a>
-</p>
+<a href="https://codecrafted.fr">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Des projets d’équipe. Un seul développeur. David Meunier, développeur fullstack à Bordeaux : 1 personne, 4 grands projets, 2 univers ouverts, plus de 10 ans de métier.">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/david-meunier-69928a192/"><img width="32px" alt="Linkedin" title="Linkedin"  src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/social_logo/linkedin_purple.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="mailto:david_meunier@hotmail.fr"><img width="32px" alt="Email" title="Email" src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/social_logo/email_purple.png"></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
+  <a href="https://codecrafted.fr"><b>codecrafted.fr</b></a>
+  &nbsp;·&nbsp; <a href="https://codecrafted.fr/projets">Projets</a>
+  &nbsp;·&nbsp; <a href="https://codecrafted.fr/astrophoto">Astrophoto</a>
+  &nbsp;·&nbsp; <a href="https://codecrafted.fr/peche">Pêche</a>
+  &nbsp;·&nbsp; <a href="https://codecrafted.fr/contact">Contact</a>
+  &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/david-meunier-69928a192/">LinkedIn</a>
 </p>
 
-<br/>
-
-## About me
-
-I'm currently working as a Fullstack Developer for a company called MCMA Solutions, which operates in the field of energy management for large enterprises and the public sector<br>
-🚀 Vue3 / Nuxt / React / Next / WPF / MongoDB / SQL / Express / Spring 🚀
-
--   🔭 &nbsp; I am passionate and happy as a Web Developer
--   🌱 &nbsp; I'm on track with learning more about Desktop applications with C# and its framework WPF
--   🥅 &nbsp; Goals : overcome my imposter syndrome
--   💬 &nbsp; Ask me about Astronomy, fishing and bass guitar
--   ⚡ &nbsp; Fun fact: I never eat couscous without gruyere
+<details>
+<summary><b>English version</b></summary>
 
 <br>
 
-## 🔧 Languages & Tools
+<a href="https://codecrafted.fr/en">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/en/hero-dark.svg">
+    <img src="assets/en/hero-light.svg" width="100%" alt="Team-sized projects. A single developer. David Meunier, fullstack developer in Bordeaux, France: 1 person, 4 major projects, 2 open universes, more than 10 years of craft.">
+  </picture>
+</a>
+
+Fullstack developer in Bordeaux, France. **CodeCrafted** is a one-person workshop: every project is imagined, designed, coded, tested and shipped end to end, from interface to infrastructure.
+
+### Four worlds, one workshop
+
+A game, a launcher, a vault, a club platform: each project has its own trade, its own material and its own constraints.
 
 <p align="center">
-  <!-- Tools icons by @mikecodesdotnet :  https://github.com/MikeCodesDotNET/ColoredBadges -->
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/visualstudio_logo.svg" alt="vscode" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/bash_logo.svg" alt="bash" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/html_logo.svg" alt="html" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/css3_logo.svg" alt="css3" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/js_logo.svg" alt="js" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/java.svg" alt="java" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/csharp.svg" alt="c#" style="vertical-align:top; margin:4px">
-  
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/react_logo.svg" alt="react" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/vue.svg" alt="vue" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/nodejs_logo.svg" alt="nodejs" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/Greenystuff/Greenystuff/blob/main/Ressources/languages_logo/wpf.svg" alt="wpf" style="vertical-align:top; margin:4px">
+  <a href="https://codecrafted.fr/en/projets/spacy"><img src="assets/en/world-spacy.svg" width="49%" alt="Spacy, online space strategy game: a procedural universe of 10 galaxies, with fleets, battles and alliances in real time, in the browser and on Steam."></a>
+  <a href="https://codecrafted.fr/en/projets/phenix-launcher"><img src="assets/en/world-phenix.svg" width="49%" alt="Phenix Launcher, Windows launcher and its ecosystem: it sets up the player’s machine, syncs the mods and starts Arma 3. Behind it, a real-time API, accounts, a shop and bots."></a>
 </p>
+<p align="center">
+  <a href="https://codecrafted.fr/en/projets/safetale"><img src="assets/en/world-safetale.svg" width="49%" alt="SafeTale, digital vault: passwords, codes and writings, encrypted, opening to someone you trust only if you stop giving signs of life."></a>
+  <a href="https://codecrafted.fr/en/projets/salaunes-country-dans"><img src="assets/en/world-salaunes.svg" width="49%" alt="Salaunes Country Dan’s, a dance club’s platform: the website, registrations, schedule, videos and music, run by its volunteers."></a>
+</p>
+
+### In the evening, the workshop leaves the desk
+
+Two communities open to everyone, built around two passions: the sky and the water.
+
+<p align="center">
+  <a href="https://codecrafted.fr/en/astrophoto"><img src="assets/en/universe-astro.svg" width="49%" alt="Astrophotography: share your photos of the sky, identify them star by star, plan your nights."></a>
+  <a href="https://codecrafted.fr/en/peche"><img src="assets/en/universe-peche.svg" width="49%" alt="Fishing: keep your catch log, compare techniques, find the good spots again."></a>
+</p>
+
+A photo of the sky posted on the platform is recognised with no hint given: the field is solved, then its objects are named among nearly 157 million references and 23 catalogues. More on the organisation page, [CodeCrafted-Corp](https://github.com/CodeCrafted-Corp).
+
+### A year of work, seen as a sky
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/en/sky-dark.svg">
+  <img src="assets/en/sky-light.svg" width="100%" alt="The year’s sky: the GitHub contribution calendar, one star per day, and tonight’s sky in Bordeaux (Moon phase, hours of full darkness).">
+</picture>
+
+<sub>Redrawn every day by a GitHub Action from the contribution calendar. The Moon phase and the hours of full darkness are computed for Bordeaux.</sub>
+
+### The workbench
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/en/bench-dark.svg">
+  <img src="assets/en/bench-light.svg" width="100%" alt="The workbench: Vue 3, Nuxt 4, TypeScript, Vuetify, Three.js; Node.js, Express, Laravel, RabbitMQ, Redis Streams, WebSocket; C#, .NET, WPF, Electron; PostgreSQL, MongoDB, MariaDB, Redis, Elasticsearch, MinIO; Docker, GitHub Actions, GitLab CI, SonarQube, Sentry. Each tool carries one dot per project where it is used.">
+</picture>
+
+### Away from the screen
+
+A telescope, fishing rods and a bass guitar. And never couscous without gruyère.
+
+<p align="center">
+  <a href="https://codecrafted.fr/en/contact"><img src="assets/en/button-write.svg" height="48" alt="Write to me"></a>
+</p>
+
+<hr>
+
+</details>
+
+Développeur fullstack à Bordeaux. **CodeCrafted** est un atelier d’une seule personne : chaque projet y est imaginé, dessiné, codé, testé et mis en production de bout en bout, de l’interface à l’infrastructure.
+
+## Quatre mondes, un seul atelier
+
+Un jeu, un launcher, un coffre-fort, une plateforme de club : chaque projet a son métier, sa matière et ses contraintes.
+
+<p align="center">
+  <a href="https://codecrafted.fr/projets/spacy"><img src="assets/world-spacy.svg" width="49%" alt="Spacy, jeu de stratégie spatiale en ligne : un univers procédural de 10 galaxies, des flottes, des combats et des alliances en temps réel, dans le navigateur et sur Steam."></a>
+  <a href="https://codecrafted.fr/projets/phenix-launcher"><img src="assets/world-phenix.svg" width="49%" alt="Phenix Launcher, launcher Windows et son écosystème : il prépare le poste du joueur, synchronise les mods et lance Arma 3. Derrière lui, une API temps réel, des comptes, une boutique et des bots."></a>
+</p>
+<p align="center">
+  <a href="https://codecrafted.fr/projets/safetale"><img src="assets/world-safetale.svg" width="49%" alt="SafeTale, coffre-fort numérique : mots de passe, codes et écrits chiffrés, qui ne s’ouvrent à une personne de confiance que si vous ne donnez plus signe de vie."></a>
+  <a href="https://codecrafted.fr/projets/salaunes-country-dans"><img src="assets/world-salaunes.svg" width="49%" alt="Salaunes Country Dan’s, plateforme d’un club de danse : le site, les inscriptions, le planning, les vidéos et la musique, gérés par ses bénévoles."></a>
+</p>
+
+## Le soir, l’atelier sort du bureau
+
+Deux communautés ouvertes à tous, construites autour de deux passions : le ciel et l’eau.
+
+<p align="center">
+  <a href="https://codecrafted.fr/astrophoto"><img src="assets/universe-astro.svg" width="49%" alt="Astrophoto : partager ses photos du ciel, les identifier étoile par étoile, préparer ses nuits."></a>
+  <a href="https://codecrafted.fr/peche"><img src="assets/universe-peche.svg" width="49%" alt="Pêche : tenir son carnet de prises, comparer les techniques, retrouver les bons coins."></a>
+</p>
+
+Une photo du ciel publiée sur la plateforme est reconnue sans rien lui dire : le champ est résolu, puis ses objets sont nommés parmi près de 157 millions de références et 23 catalogues. Le détail est sur la page de l’organisation, [CodeCrafted-Corp](https://github.com/CodeCrafted-Corp).
+
+## Une année de travail, vue comme un ciel
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg">
+  <img src="assets/sky-light.svg" width="100%" alt="Le ciel de l’année : le calendrier de contributions GitHub, une étoile par jour, et le ciel de cette nuit à Bordeaux (phase de la Lune, heures de nuit noire).">
+</picture>
+
+<sub>Redessiné chaque jour par une GitHub Action à partir du calendrier de contributions. La phase de la Lune et les heures de nuit noire sont calculées pour Bordeaux.</sub>
+
+## L’établi
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bench-dark.svg">
+  <img src="assets/bench-light.svg" width="100%" alt="L’établi : Vue 3, Nuxt 4, TypeScript, Vuetify, Three.js ; Node.js, Express, Laravel, RabbitMQ, Redis Streams, WebSocket ; C#, .NET, WPF, Electron ; PostgreSQL, MongoDB, MariaDB, Redis, Elasticsearch, MinIO ; Docker, GitHub Actions, GitLab CI, SonarQube, Sentry. Chaque outil porte un point par projet où il sert.">
+</picture>
+
+<details>
+<summary><b>Comment cette page se fabrique</b></summary>
 
 <br>
 
-## 📈 GitHub Stats
+Aucune image de cette page ne vient d’un service tiers. Un script TypeScript, lancé tel quel par Node, les dessine en SVG et les range dans [`assets/`](assets) ; une GitHub Action le relance chaque jour.
 
-<div align="center">
-<!-- GitHub Stats tools by @anuraghazra : https://github.com/anuraghazra/github-readme-stats  -->
-<a href="https://github.com/Greenystuff">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=greenystuff&show_icons=true&line_height=27&theme=radical"/>
-</a>
-<a href="https://github.com/Greenystuff">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=greenystuff&langs_count=3&theme=radical" />
-</a>
-</div>
+```mermaid
+flowchart LR
+    cron([Chaque jour]) --> action[GitHub Action]
+    action --> calendar[Calendrier de<br>contributions]
+    action --> almanac[Lune et nuit noire<br>à Bordeaux]
+    fonts[Polices du site,<br>composées par HarfBuzz] --> build
+    calendar --> build[scripts/build.ts]
+    almanac --> build
+    build --> assets[assets/*.svg<br>clair et sombre]
+    assets --> readme([Cette page])
+```
 
-## Miscellaneous
+- **Typographie** : une image de README ne charge aucune police. Les textes sont composés par HarfBuzz avec les polices de [codecrafted.fr](https://codecrafted.fr) (crénage compris), puis posés en tracés.
+- **Thèmes et langues** : chaque panneau existe en clair et en sombre, en français et en anglais ; `<picture>` laisse GitHub choisir selon le thème du visiteur.
+- **Animations** : du CSS dans le SVG, arrêté quand le système demande de réduire les animations.
+- **Ciel** : le calendrier vient de l’API GraphQL de GitHub ; la Lune et le crépuscule astronomique sont calculés sur place, sans appel extérieur.
 
-<!-- Random jokes by @ABSphreak : https://github.com/ABSphreak/readme-jokes -->
-<p align="center">Just a Random programming jokes :</p>
+```bash
+npm ci
+GITHUB_TOKEN=$(gh auth token) npm run build   # relève les contributions puis dessine
+npm run build:offline                          # redessine à partir du dernier relevé
+```
 
-<div align="center"><img src="https://readme-jokes.vercel.app/api" alt="Jokes Card" /></div>
+</details>
+
+## Hors de l’écran
+
+Un télescope, des cannes à pêche et une basse. Et jamais de couscous sans gruyère.
+
+<p align="center">
+  <a href="https://codecrafted.fr/contact"><img src="assets/button-write.svg" height="48" alt="Écrire"></a>
+  &nbsp;
+  <a href="https://codecrafted.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-site-dark.svg"><img src="assets/button-site-light.svg" height="48" alt="codecrafted.fr"></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/david-meunier-69928a192/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="48" alt="LinkedIn"></picture></a>
+</p>
+
+<p align="center"><sub>Fait main à Bordeaux</sub></p>
