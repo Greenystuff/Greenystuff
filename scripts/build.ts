@@ -7,6 +7,7 @@ import { THEMES } from './lib/palette.ts';
 import { bench } from './scenes/bench.ts';
 import { button } from './scenes/button.ts';
 import { hero } from './scenes/hero.ts';
+import { siteLink } from './scenes/siteLink.ts';
 import { sky } from './scenes/sky.ts';
 import { universeCard } from './scenes/universes.ts';
 import { worldCard } from './scenes/worlds.ts';
@@ -49,6 +50,7 @@ for (const locale of LOCALES) {
 }
 
 for (const theme of THEMES) {
+    write(`site-link-${theme}.svg`, siteLink('codecrafted.fr', theme));
     write(`button-site-${theme}.svg`, button('codecrafted.fr', 'ghost', theme));
     write(`button-linkedin-${theme}.svg`, button('LinkedIn', 'ghost', theme));
 }

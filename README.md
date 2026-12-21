@@ -8,8 +8,11 @@
 </a>
 
 <p align="center">
-  <a href="https://codecrafted.fr"><b>codecrafted.fr</b></a>
-  &nbsp;·&nbsp; <a href="https://codecrafted.fr/projets">Projets</a>
+  <a href="https://codecrafted.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-link-dark.svg"><img src="assets/site-link-light.svg" height="46" alt="codecrafted.fr"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://codecrafted.fr/projets">Projets</a>
   &nbsp;·&nbsp; <a href="https://codecrafted.fr/astrophoto">Astrophoto</a>
   &nbsp;·&nbsp; <a href="https://codecrafted.fr/peche">Pêche</a>
   &nbsp;·&nbsp; <a href="https://codecrafted.fr/contact">Contact</a>
