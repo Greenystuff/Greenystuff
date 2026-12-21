@@ -28,7 +28,7 @@
   </picture>
 </a>
 
-Fullstack developer in Bordeaux, France. **CodeCrafted** is a one-person workshop: every project is imagined, designed, coded, tested and shipped end to end, from interface to infrastructure.
+Fullstack developer in Bordeaux, France, working in technology and software development for more than ten years. **CodeCrafted** is a one-person workshop: every project is imagined, designed, coded, tested and shipped end to end, from interface to infrastructure.
 
 ### Four worlds, one workshop
 
@@ -45,7 +45,7 @@ A game, a launcher, a vault, a club platform: each project has its own trade, it
 
 ### In the evening, the workshop leaves the desk
 
-Two communities open to everyone, built around two passions: the sky and the water.
+Two communities open to everyone, born from two passions also pursued for more than ten years: the sky and the water.
 
 <p align="center">
   <a href="https://codecrafted.fr/en/astrophoto"><img src="assets/en/universe-astro.svg" width="49%" alt="Astrophotography: share your photos of the sky, identify them star by star, plan your nights."></a>
@@ -82,7 +82,7 @@ A telescope, fishing rods and a bass guitar.
 
 </details>
 
-Développeur fullstack à Bordeaux. **CodeCrafted** est un atelier d’une seule personne : chaque projet y est imaginé, dessiné, codé, testé et mis en production de bout en bout, de l’interface à l’infrastructure.
+Développeur fullstack à Bordeaux, dans la technologie et le développement depuis plus de dix ans. **CodeCrafted** est un atelier d’une seule personne : chaque projet y est imaginé, dessiné, codé, testé et mis en production de bout en bout, de l’interface à l’infrastructure.
 
 ## Quatre mondes, un seul atelier
 
@@ -99,7 +99,7 @@ Un jeu, un launcher, un coffre-fort, une plateforme de club : chaque projet a so
 
 ## Le soir, l’atelier sort du bureau
 
-Deux communautés ouvertes à tous, construites autour de deux passions : le ciel et l’eau.
+Deux communautés ouvertes à tous, nées de deux passions pratiquées elles aussi depuis plus de dix ans : le ciel et l’eau.
 
 <p align="center">
   <a href="https://codecrafted.fr/astrophoto"><img src="assets/universe-astro.svg" width="49%" alt="Astrophoto : partager ses photos du ciel, les identifier étoile par étoile, préparer ses nuits."></a>
