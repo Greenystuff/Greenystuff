@@ -11,7 +11,7 @@ const FACES = {
     textStrong: { file: 'InstrumentSans.ttf', variations: { wght: 600 } },
     mono: { file: 'JetBrainsMono.ttf', variations: { wght: 500 } },
     spacy: { file: 'Exo2.ttf', variations: { wght: 700 } },
-    salaunes: { file: 'Rye.ttf', variations: {} },
+    salaunes: { file: 'Besley.ttf', variations: { wght: 800 } },
 } as const satisfies Record<string, { file: string; variations: Record<string, number> }>;
 
 export type FaceName = keyof typeof FACES;
